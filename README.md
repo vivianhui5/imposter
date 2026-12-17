@@ -1,6 +1,6 @@
 # imposter
 
-rebuilt a simpler ad free imposter :)
+rebuilt a simpler + ad free imposter :)
 
 use here: https://imposter-orcin-nine.vercel.app/
 
